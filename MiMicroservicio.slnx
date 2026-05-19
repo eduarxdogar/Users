@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Microservicio.Back.Domain/Microservicio.Back.Domain.csproj" />
+  <Project Path="MiMicroservicio.Back.Api/MiMicroservicio.Back.Api.csproj" />
+  <Project Path="MiMicroservicio.Back.Application/MiMicroservicio.Back.Application.csproj" />
+  <Project Path="MiMicroservicio.Back.Infrastructure/MiMicroservicio.Back.Infrastructure.csproj" />
+</Solution>
